@@ -2,7 +2,7 @@
 
 **Original ideas, brought to life with people in mind.**
 
-Starchild Innovations LLC is an independent company for software, AI and games, founded in 2026 by Zach Lipscomb in Sacramento, California. Its published work so far is four open-source projects, each released as v0.1.0:
+Starchild Innovations LLC is an independent company for software, AI and games, founded in 2026 by Zach Lipscomb in Sacramento, California. Its published work so far is four open-source projects, each now at v0.1.1:
 
 | Project | What it is | License |
 |---|---|---|
