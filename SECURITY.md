@@ -10,7 +10,7 @@ Include what you found, how to reproduce it, the version or commit you tested, a
 
 ## Supported versions
 
-Fixes go into the latest release of each project (currently v0.1.0) and the `master` branch.
+Fixes land on each project's `master` branch first, and go out in its next release. Please test against `master` where you can.
 
 ## Things to know
 
