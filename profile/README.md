@@ -11,7 +11,7 @@ Starchild Innovations LLC is an independent company for software, AI and games, 
 | [Noia](https://github.com/starchild-innovations/Noia) | A lab where AI agents debate a research question and write a report | AGPL-3.0-or-later |
 | [Comic Cataloguer](https://github.com/starchild-innovations/comic-cataloguer) | A desktop app that catalogs and prices a comic collection | MIT |
 
-These are source releases: fork them, or run them from source; each README covers setup. Each release's notes say what works, what it needs, and which outside AI services it calls with the keys you supply. The projects send nothing back to Starchild.
+These are source releases: fork them, or run them from source; each README covers setup. Each release's notes say what changed, what it needs, and which outside AI services it calls with the keys you supply. The projects send nothing back to Starchild.
 
 They were written with the help of AI coding assistants, under Zach's direction and review.
 
